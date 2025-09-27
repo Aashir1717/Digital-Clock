@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alan Sans", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2e2e2e;
+}
+
+.digital-clock{
+    position: relative;
+    color: crimson;
+    background: repeating-linear-gradient(45deg, black, transparent 100px);
+    width: 425px;
+    padding: 20px 45px;
+    box-shadow: 0px 5px 25px;
+     /* rgba(15, 22, 40,0.10); */
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.time{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hours, .dots, .minutes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    padding: 0 10px;
+    line-height: 125px;
+}
+.hours,.minutes{
+    font-size: 6.5rem;
+    width: 125px;
+}
+
+.dots{
+    font-size: 5em;
+    color: whitesmoke;
+}
+.hours{
+    background: -webkit-linear-gradient(90deg, #635df6, #5fd55f);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.minutes{
+    background: -webkit-linear-gradient(90deg, #ff5e9a, #ffb960);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.right-side{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 10px;
+}
+.period,.seconds{
+    font-size: 1.2em;
+    font-weight: 500;
+}
+.period{
+    transform: translateY(-20px);
+     background: -webkit-linear-gradient(90deg, #e8f405, #ff0b20);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.seconds{
+    transform: translateY(16px);
+    
+    background: -webkit-linear-gradient(90deg, #08cd4a, #3007e4);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.calender{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-bottom: 5px;
+    background: -webkit-linear-gradient(90deg, #cd5408, #0eeddb);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.day-name, .day-number, .year{
+    margin-left: 10px;
+
+}
